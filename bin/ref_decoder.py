@@ -7,14 +7,14 @@ import sys
 help_text = """
 Usage / 使用方法:
 
-    python3 reffer_decoder.py "HTML_Encoded_Error_String"
+    python3 ref_decoder.py "HTML_Encoded_Error_String"
 
     Note: We need double quote " out of the HTML_Encoded_Error_String
     注: HTML_Encoded_Error_String 两侧需要双引号.
 
     e.g. / 例如:
     1. Input / 输入:
-        python3 reffer_decoder.py "Reference&#32;&#35;9&#46;99093e17&#46;1655882606&#46;13d27567"
+        python3 ref_decoder.py "Reference&#32;&#35;9&#46;99093e17&#46;1655882606&#46;13d27567"
     2. Output / 输出:
         9.77cc4d17.1655700986.131e60fa
 """

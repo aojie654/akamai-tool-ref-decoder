@@ -8,10 +8,10 @@
 
 ## 0x01. How to use
 
-1. create an alias in shell rc/profile. For e.g. the script path is `/Users/user/git/akamai-tool-ref-decoder/bin/reffer_decoder.py` :
+1. create an alias in shell rc/profile. For e.g. the script path is `/Users/user/git/akamai-tool-ref-decoder/bin/ref_decoder.py` :
 
     ``` shell
-    alias akrefd="python3 /Users/user/git/akamai-tool-ref-decoder/bin/reffer_decoder.py"
+    alias akrefd="python3 /Users/user/git/akamai-tool-ref-decoder/bin/ref_decoder.py"
     ```
 
 2. Using alias "akrefd" but remember to add the double quote to reference code like:
